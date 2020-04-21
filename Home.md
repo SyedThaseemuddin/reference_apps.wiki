@@ -27,3 +27,31 @@ _For example_, the application “Fitness Tracker” is built to target the heal
 ![mchp](images/Imp.png)
 **Important!**
 The reference_apps repository is an alternative source of application examples. MPLAB Harmony 3 provides more product-specific examples pertaining to peripheral libraries (PLIB), drivers and middleware. Refer to the Harmony [csp](https://github.com/Microchip-MPLAB-Harmony/csp), [core](https://github.com/Microchip-MPLAB-Harmony/core) or technology-specific repositories on GitHub for more application examples.
+
+### Instructions
+Each application example is accompanied by documentation in the form of a readme file. The readme file is available in .md and .html format. The documentation describes the demo application functionality, hardware utilization, software or tools used and operation instructions under the following heads.
+* Description
+* Modules/Technology Used
+* Hardware Used
+* Software/Tools Used
+* Setup
+* Programming binary/hex file
+* Programming/Debugging Application Project
+* Running the Demo
+* Comments
+* Revision
+
+### Standalone
+As with all MPLAB Harmony 3 applications, each application is stand-alone in nature. The application project folder contains all the source/header files and libraries (if any) that is required to build and run it. The standalone projects are directory independent and can be placed in any directory of choice (except that the projects are not kept deep in the directory structure to avoid compiling errors due to long project path).
+
+### Enhancements or Extensions
+Although each application can run stand-alone from within its folder using one of the 2 methods of programming mentioned in the Instructions section above.  
+If an application is required to be enhanced, extended, or simply needs to use the MPLAB Harmony Configurator and generate the code freshly, the application requires the presence of other Harmony repositories. 
+In the documentation, the section “Software/Tools Used” mentions the MPLAB Harmony 3 repositories used to build this application.  
+In the documentation, the section “Comments”, relevant reference documentation in the form of an application note or a detailed step by step training modules is given. This information helps in understanding and building the application from scratch and it also guides with steps to enhance or extend the existing application.
+
+### Hex/Binary image
+The applications are also provided with a pre-built hex/binary file. The user need not compile or build the application and can try it out on the hardware. This would be helpful to try out the application to get out of box experience.
+
+
+ 
