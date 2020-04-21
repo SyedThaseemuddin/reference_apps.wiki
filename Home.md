@@ -24,6 +24,7 @@ _For example_, the application “Fitness Tracker” is built to target the heal
 * Applications demonstrating certain specific capabilities of the Microchip 32-bit SAM and PIC MCUs. For example Low Power application on SAM L21 Xplained Pro Evaluation Kit demonstrating idle and standby modes
 * Getting started applications pertaining to the Microchip's MCU products. These getting started applications demonstrates the usage of MPLAB Harmony 3 framework by exercising commonly used peripheral features.
 
+<img src = "images/Imp.png" width="33" height="33" align="middle">
 
 
 #### Note:
