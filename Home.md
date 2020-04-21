@@ -44,11 +44,11 @@ Each application example is accompanied by documentation in the form of a readme
 ### Standalone
 As with all MPLAB Harmony 3 applications, each application is stand-alone in nature. The application project folder contains all the source/header files and libraries (if any) that is required to build and run it. The standalone projects are directory independent and can be placed in any directory of choice (except that the projects are not kept deep in the directory structure to avoid compiling errors due to long project path).
 
-### Enhancements or Extensions
-Although each application can run stand-alone from within its folder using one of the 2 methods of programming mentioned in the Instructions section above.  
+### Enhancements/Extensions
+Although each application can run stand-alone from within its folder using one of the 2 methods of programming mentioned in the [Instructions](#Instructions) section above.  
 If an application is required to be enhanced, extended, or simply needs to use the MPLAB Harmony Configurator and generate the code freshly, the application requires the presence of other Harmony repositories. 
-In the documentation, the section “Software/Tools Used” mentions the MPLAB Harmony 3 repositories used to build this application.  
-In the documentation, the section “Comments”, relevant reference documentation in the form of an application note or a detailed step by step training modules is given. This information helps in understanding and building the application from scratch and it also guides with steps to enhance or extend the existing application.
+In the documentation, the section **Software/Tools Used** mentions the MPLAB Harmony 3 repositories used to build this application.  
+In the documentation, the section **Comments**, relevant reference documentation in the form of an application note or a detailed step by step training modules is given. This information helps in understanding and building the application from scratch and it also guides with steps to enhance or extend the existing application.
 
 ### Hex/Binary image
 The applications are also provided with a pre-built hex/binary file. The user need not compile or build the application and can try it out on the hardware. This would be helpful to try out the application to get out of box experience.
